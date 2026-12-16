@@ -1,0 +1,22 @@
+{
+  "projectTitle": "sketchmap",
+  "description": "Dimensionality reduction and collective-variable mapping toolkit for atomistic trajectories and high-dimensional free-energy landscapes.",
+  "folders": [
+    "docs",
+    "src",
+    "examples"
+  ],
+  "excludeFolders": [
+    ".git",
+    ".pixi",
+    "build",
+    "tests"
+  ],
+  "excludeFiles": [
+    "pixi.lock"
+  ],
+  "rules": [
+    "Use documented sketch-map CLI flags and distance/sigmoid parameters from docs/ and examples/.",
+    "Preserve deterministic random seeds when comparing landmark projections."
+  ]
+}
